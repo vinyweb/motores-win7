@@ -1,0 +1,5 @@
+librosa
+auto-editor
+whisperx
+demucs
+soundfile
