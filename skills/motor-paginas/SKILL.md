@@ -13,7 +13,7 @@ Tudo em português do Brasil: resposta, texto de tela, comentário, mensagem de 
 
 Decisão do Viny: **toda landing page criada por qualquer motor da Win7 (este, o robô 3 do Cérebro, o padrão Win7, o núcleo) sai como landing page inteligente**: campo de pergunta no estilo de prompt (campo de texto + botão de microfone para perguntar por áudio) e a resposta aparecendo dentro da própria página. Não é mais um tipo de página à parte, é o padrão. LP sem o campo só se o Viny pedir expressamente para aquela página.
 
-O que isso exige em cada página e como montar: `references/assistente-ia.md`, seção "Padrão obrigatório".
+O que isso exige em cada página: `references/assistente-ia.md`, seção "Padrão obrigatório". O componente pronto para copiar está em `assets/campo-pergunta/` (`exemplo.html` + `LEIA-ME.md`).
 
 ## Antes de qualquer coisa: que tipo de página é?
 

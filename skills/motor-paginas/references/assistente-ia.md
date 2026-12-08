@@ -21,7 +21,7 @@ Decisão do Viny. Vale para todos os motores de landing page da Win7: este, o ro
 
 | Nível | Quando | Onde está |
 |---|---|---|
-| Catálogo na página, sem servidor | Toda LP nova, página estática, robô 3 | `cerebro-win7med\motor2-execucao\motor\lp-elegante.js` (bloco "campo de pergunta") + `elegante\tema.html` (marcador `{{PERGUNTA}}`), ADR-011 do Cérebro. Copiar daqui para LP autoral ou do padrão Win7 |
+| Catálogo na página, sem servidor | Toda LP nova, página estática, robô 3 | **`assets/campo-pergunta/` deste motor** (`exemplo.html` abre sozinho e `LEIA-ME.md` diz o que copiar). Origem: `cerebro-win7med\motor2-execucao\motor\lp-elegante.js` (bloco "campo de pergunta") + `elegante\tema.html` (marcador `{{PERGUNTA}}`), ADR-011 do Cérebro. Copiar daqui para LP autoral ou do padrão Win7 |
 | Núcleo com catálogo aprovado e persona | Cliente com persona própria (nome aprovado pelo Viny), painel e leads | `lps-inteligentes\nucleo` (`site-comum\assistente.mjs`, `voz-lis.mjs`, `atendimento\motor-audio.mjs`; campo montado em `ferramentas\montar-tenant.mjs`, função `busca`) + tenant em `inteligentes\<slug>` |
 | Núcleo com IA e voz ligadas | Só com ok do Viny (custo e termos) | mesmo núcleo, `agente.json` com `ia.ligada` e `voz.ouvir` |
 
