@@ -90,3 +90,8 @@ Pastas de cliente relacionadas: `lp-dentista\` (dentista 24h; `ferramentas\gerar
 - Cloudflare da Win7 por token (DNS). Criar zona nova ainda exige o painel.
 - Netlify: duas contas no CLI (ver memória `reference_netlify_contas`); conferir a conta antes do deploy. Só para prévia.
 - Segredos ficam em `.segredos\` de cada projeto. Nunca copiar segredo para chat, skill ou git.
+
+## Campo de pergunta (toda LP, desde 08/12/2026)
+- Versão sem servidor (catálogo na página): `cerebro-win7med/motor2-execucao/motor/lp-elegante.js` + `elegante/tema.html` (ADR-011 do Cérebro). É a referência para copiar em LP autoral ou do padrão Win7.
+- Regra escrita no padrão: `construtor-lp/PADRAO-LP-WIN7.md`, seção 20.
+- Versão completa (persona, painel, IA e voz opcionais): `lps-inteligentes/nucleo`.
